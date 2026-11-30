@@ -58,21 +58,21 @@
      "q": "Combien de temps au minimum une paire de chaussures en cuir doit-elle reposer entre deux ports, selon Loake ?",
      "options": [
       "Deux heures",
-      "Vingt-quatre heures",
-      "Une semaine"
+      "Une semaine",
+      "Vingt-quatre heures"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Au moins 24 heures, pour sécher complètement et garder sa forme.",
      "ko": "Non : Loake écrit au moins 24 heures. Deux heures ne suffisent pas à sécher un cuir, et une semaine n'est demandée par personne."
     },
     {
      "q": "Quel est l'intrus parmi ces embauchoirs ?",
      "options": [
-      "Bois de cèdre non verni",
+      "Bois verni, bien brillant",
       "Bois de bouleau non verni",
-      "Bois verni, bien brillant"
+      "Bois de cèdre non verni"
      ],
-     "bonne": 2,
+     "bonne": 0,
      "ok": "Le vernis bloque l'absorption : un embauchoir verni n'aide plus à sécher.",
      "ko": "Non : le cèdre et le bouleau non vernis absorbent l'humidité. C'est le bois verni qui ne boit plus."
     },
@@ -145,11 +145,11 @@
     {
      "q": "Quel montage se reconnaît à ses deux lignes de points visibles à l'extérieur ?",
      "options": [
+      "Collé",
       "Goodyear",
-      "Norvégien",
-      "Collé"
+      "Norvégien"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Le norvégien : la trépointe est à l'extérieur, avec ses deux lignes de coutures bien visibles.",
      "ko": "Non : c'est le norvégien. Sur un Goodyear classique, les coutures sont cachées sous la trépointe."
     },
@@ -166,11 +166,11 @@
     {
      "q": "Lequel de ces montages est le plus fin, le plus léger et le plus souple, mais le moins étanche ?",
      "options": [
-      "Blake",
+      "Norvégien",
       "Goodyear",
-      "Norvégien"
+      "Blake"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Le Blake : une seule couture, pas de trépointe, donc plus souple et plus léger, mais l'eau passe plus facilement.",
      "ko": "Non : c'est le Blake. Le Goodyear et le norvégien ajoutent une trépointe, donc plus d'épaisseur et plus d'étanchéité."
     }
@@ -234,9 +234,9 @@
     {
      "q": "Laquelle de ces appellations désigne un grade précis de cuir ?",
      "options": [
-      "Cuir véritable",
+      "Cuir de qualité",
       "Pleine fleur",
-      "Cuir de qualité"
+      "Cuir véritable"
      ],
      "bonne": 1,
      "ok": "Pleine fleur : toute la fleur est gardée, sans retirer la surface.",
@@ -255,11 +255,11 @@
     {
      "q": "Que fait-on à un cuir à fleur corrigée ?",
      "options": [
-      "On ponce la surface pour effacer les défauts",
       "On ajoute une couche de chrome",
-      "On le trempe dans de l'huile"
+      "On le trempe dans de l'huile",
+      "On ponce la surface pour effacer les défauts"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "On ponce la surface, puis on teint et on gaufre un grain régulier.",
      "ko": "Non : on ponce la surface pour effacer les défauts, puis on teint et on gaufre un grain."
     }
@@ -326,11 +326,11 @@
     {
      "q": "Sur lequel de ces cuirs un spray imperméabilisant est-il déconseillé ?",
      "options": [
-      "Daim",
+      "Veau lisse ordinaire",
       "Nubuck",
-      "Veau lisse ordinaire"
+      "Daim"
      ],
-     "bonne": 2,
+     "bonne": 0,
      "ok": "Le veau lisse ordinaire : le spray est réservé au daim et au nubuck.",
      "ko": "Non : le spray se réserve précisément au daim et au nubuck. C'est le veau lisse ordinaire qui n'en veut pas."
     }
@@ -394,11 +394,11 @@
     {
      "q": "Sous quelle température une semelle Dainite durcit-elle et glisse-t-elle, selon Shoegazing ?",
      "options": [
-      "Sous 0 °C",
       "Sous 15 °C",
+      "Sous 0 °C",
       "Au-dessus de 30 °C"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Sous 0 °C : la gomme durcit et devient glissante.",
      "ko": "Non : c'est sous 0 °C que la gomme Dainite durcit et glisse."
     },
@@ -479,8 +479,8 @@
      "q": "Combien mesure un point de Paris ?",
      "options": [
       "2/3 de centimètre",
-      "1 centimètre",
-      "1/3 de pouce"
+      "1/3 de pouce",
+      "1 centimètre"
      ],
      "bonne": 0,
      "ok": "2/3 de centimètre. Le 1/3 de pouce, c'est l'orge britannique.",
@@ -489,22 +489,22 @@
     {
      "q": "Quel laçage a une oxford ?",
      "options": [
-      "Fermé : les pattes sont cousues sous l'empeigne",
+      "Pas de lacets",
       "Ouvert : les pattes sont par-dessus",
-      "Pas de lacets"
+      "Fermé : les pattes sont cousues sous l'empeigne"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Fermé : les pattes percées d'œillets sont cousues sous l'empeigne.",
      "ko": "Non : l'oxford est fermé. Le laçage ouvert, c'est la derby."
     },
     {
      "q": "Lequel de ces modèles se met sans lacets grâce à des panneaux élastiques ?",
      "options": [
-      "La derby",
       "La Chelsea",
+      "La derby",
       "L'oxford"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "La Chelsea : elle doit son élastique au caoutchouc vulcanisé de Goodyear.",
      "ko": "Non : c'est la Chelsea. La derby et l'oxford ont des lacets."
     }
@@ -572,11 +572,11 @@
     {
      "q": "Que fait la chaleur d'un radiateur à une paire en cuir, selon Loake ?",
      "options": [
-      "Elle la rend cassante",
+      "Elle la rend imperméable",
       "Elle la nourrit",
-      "Elle la rend imperméable"
+      "Elle la rend cassante"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Des températures élevées rendent le cuir et la semelle cassants.",
      "ko": "Non : selon Loake, la chaleur rend le cuir et la semelle cassants."
     },
@@ -652,11 +652,11 @@
     {
      "q": "Quel produit forme une barrière dure contre la pluie et les rayures ?",
      "options": [
-      "La crème",
       "La cire (le cirage)",
+      "La crème",
       "La brosse"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "La cire : un peu de soin, surtout de la brillance et une barrière dure.",
      "ko": "Non : c'est la cire. La crème nourrit et recolore, la brosse nettoie."
     },
@@ -736,11 +736,11 @@
     {
      "q": "Avec trois paires portées à tour de rôle, une par jour, combien de repos a chaque paire ?",
      "options": [
+      "Une semaine",
       "24 heures",
-      "48 heures",
-      "Une semaine"
+      "48 heures"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "48 heures : chaque paire repose deux jours entre deux ports.",
      "ko": "Non : avec trois paires, chacune repose deux jours, soit 48 heures. Deux paires donnent 24 heures."
     },
@@ -824,8 +824,8 @@
      "q": "Quelle marque appartient à Prada depuis 1999 ?",
      "options": [
       "Church's",
-      "Loake",
-      "Alden"
+      "Alden",
+      "Loake"
      ],
      "bonne": 0,
      "ok": "Church's, fondée en 1873 à Northampton, est à Prada depuis 1999.",
@@ -921,8 +921,8 @@
      "q": "Quel mot cherches-tu sur une fiche japonaise pour connaître le montage de la chaussure ?",
      "options": [
       "製法 (seihō)",
-      "色 (couleur)",
-      "税込 (taxe comprise)"
+      "税込 (taxe comprise)",
+      "色 (couleur)"
      ],
      "bonne": 0,
      "ok": "製法 : la méthode de fabrication, donc le montage. 税込 veut dire taxe comprise.",
@@ -1122,5 +1122,6 @@
   }
  ],
  "credits_titre": "Sources : Loake, Horween, Crockett & Jones, Paraboot, J.M. Weston (Europe et Japon), Meermin, Regal Japon, Shoegazing, The Shoe Snob, Bespoke Unit, Gentleman's Gazette, Wikipédia (Goodyear welt, Blake stitch, cordovan, cuir, Vibram, Oxford, Derby, Chelsea boot, pointures, cirage), Que Choisir, DGCCRF, JNTO (détaxe), BCE (change) et Vinted (prix demandés). Faits, contradictions, incertains et liens : <a href=\"https://github.com/damienrsl/cours-chaussures-classiques/blob/main/recherche.md\">recherche.md</a>. <a href=\"https://damienrsl.github.io/cours-vetement/\">Tous les cours vêtement</a>. Photos Wikimedia Commons, libres de droits : les crédits sont sous chaque image.",
- "credits": []
+ "credits": [],
+ "_melange": true
 }
