@@ -1,0 +1,6 @@
+outils/
+captures/
+brut/
+notes-brut.md
+.DS_Store
+__pycache__/

@@ -1,0 +1,1126 @@
+{
+ "titre": "Un soulier, ça se repose",
+ "chapo": "Pourquoi une paire doit reposer, ce que cachent les montages, les cuirs, les semelles et les formes, comment les entretenir, et comment tenir trois paires toute l'année en achetant au Japon ou d'occasion. Prix de onze marques relevés le 30/11/2026.",
+ "meta": "Cours · Chaussures, guides d'achat · 55 min",
+ "hook": "Chez Weston, trois mocassins « 180 » coûtent 480 €, 820 € et 2 690 €. La différence commence sous le pied. Ce cours t'apprend à la lire, et à tenir une rotation de trois paires.",
+ "img": "img/",
+ "photo_une": {
+  "src": "une.jpg",
+  "cap": "Un mur de formes en bois à chaussures, de toutes tailles : chaque soulier classique se construit autour d'une forme. Photo : Wilfredor, CC0"
+ },
+ "chapitres": [
+  {
+   "titre": "Repos",
+   "accroche": "Une chaussure ne sèche pas pendant que tu dors : elle sèche si tu lui en laisses le temps.",
+   "chiffre": {
+    "v": "24 à 48 h",
+    "t": "de repos entre deux ports : 24 h au minimum selon Loake, 48 h si la paire est trempée ou à semelle de gomme (Shoegazing)."
+   },
+   "paras": [
+    "Ton pied transpire, même par temps frais. Une source médicale grand public compte environ 250 000 glandes sudoripares pour une paire de pieds, et à peu près une demi-pinte de sueur par jour, soit environ un quart de litre. Cette eau ne s'évapore pas toute seule dans l'air : elle part dans la doublure, dans la première (la semelle intérieure) et dans le cuir. Si tu remets la même paire le lendemain, elle n'a pas fini de sécher.",
+    "Loake, qui fabrique des chaussures cousues Goodyear depuis 1880, écrit qu'une période d'au moins 24 heures permet aux chaussures de sécher complètement et de garder leur forme. Le blog Shoegazing va dans le même sens : une chaussure portée humide s'use beaucoup plus vite, côté tige comme côté semelle et liège. Ce sont des conseils de fabricants et de spécialistes, pas une mesure de laboratoire, et on le dit. Mais aucune des sources lues pour ce cours ne conseille d'enchaîner deux jours avec la même paire.",
+    "Le deuxième réflexe, ce sont les embauchoirs, ces formes en bois que l'on glisse dans la chaussure. Ils gardent la forme pendant que le cuir sèche, et Shoegazing conseille de les poser tout de suite, quand la chaussure est encore chaude et humide, puis de les laisser au moins 24 heures. Un bois non verni absorbe une partie de l'humidité, un embauchoir en plastique n'absorbe rien. Un bois verni, lui, ne boit plus.",
+    "Le cèdre a une réputation, et c'est là que les experts se disputent. Loake le dit particulièrement efficace pour absorber l'humidité, alors que Shoegazing répond que son vrai avantage est son odeur, et que le bouleau ou l'érable font aussi bien. Autre désaccord : un revendeur américain conseille d'aérer la chaussure jusqu'à une heure avant de poser l'embauchoir, Shoegazing de le poser tout de suite. Retiens ce qui fait consensus : un embauchoir en bois non verni, et une journée de repos.",
+    "Reste l'arithmétique, qui n'est dans aucune source mais qui se calcule. Si tu portes une paire par jour, à tour de rôle, chaque paire se repose autant de jours qu'il y a de paires moins une. Deux paires donnent 24 heures de repos, le minimum. Trois paires en donnent 48, ce qui couvre la pluie et les semelles de gomme, plus lentes à sécher."
+   ],
+   "tableau": {
+    "cols": [
+     "Situation",
+     "Repos conseillé"
+    ],
+    "rows": [
+     [
+      "Journée normale, semelle cuir",
+      "24 h (Loake)"
+     ],
+     [
+      "Paire trempée",
+      "2 jours (Shoegazing)"
+     ],
+     [
+      "Semelle gomme, longue journée d'hiver",
+      "2 jours (Shoegazing)"
+     ],
+     [
+      "Embauchoirs en bois non verni",
+      "À poser tout de suite"
+     ],
+     [
+      "Embauchoirs vernis",
+      "Ils n'absorbent plus"
+     ]
+    ]
+   },
+   "note": "À savoir : la quantité de sueur varie selon les sources (Cleveland Clinic annonce 250 000 glandes par pied et une pinte par jour, patient.info 250 000 pour la paire et une demi-pinte). Les 24 heures viennent de marques et de blogs spécialisés, pas d'une étude. La page Wikipédia sur les embauchoirs ne cite que des blogs et des revendeurs.",
+   "citation": "Une paire porte un jour, repose un jour.",
+   "quiz": [
+    {
+     "q": "Combien de temps au minimum une paire de chaussures en cuir doit-elle reposer entre deux ports, selon Loake ?",
+     "options": [
+      "Deux heures",
+      "Vingt-quatre heures",
+      "Une semaine"
+     ],
+     "bonne": 1,
+     "ok": "Au moins 24 heures, pour sécher complètement et garder sa forme.",
+     "ko": "Non : Loake écrit au moins 24 heures. Deux heures ne suffisent pas à sécher un cuir, et une semaine n'est demandée par personne."
+    },
+    {
+     "q": "Quel est l'intrus parmi ces embauchoirs ?",
+     "options": [
+      "Bois de cèdre non verni",
+      "Bois de bouleau non verni",
+      "Bois verni, bien brillant"
+     ],
+     "bonne": 2,
+     "ok": "Le vernis bloque l'absorption : un embauchoir verni n'aide plus à sécher.",
+     "ko": "Non : le cèdre et le bouleau non vernis absorbent l'humidité. C'est le bois verni qui ne boit plus."
+    },
+    {
+     "q": "Vrai ou faux : tous les experts s'accordent sur le fait que le cèdre est meilleur que les autres bois.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : Loake le trouve très efficace, Shoegazing dit que son avantage est surtout son parfum.",
+     "ko": "Non : les sources se contredisent. Shoegazing dit que le bouleau et l'érable font aussi bien, le cèdre sent simplement meilleur."
+    }
+   ],
+   "photo": {
+    "src": "derby-daim.jpg",
+    "cap": "Une paire de derbies en daim brun foncé au repos, avec un embauchoir en bois dans chaque chaussure. Photo : Nick-D, CC BY-SA 4.0"
+   }
+  },
+  {
+   "titre": "Montage",
+   "accroche": "Deux mocassins qui se ressemblent peuvent être assemblés de six façons, et c'est la façon qui décide si tu pourras les ressemeler.",
+   "chiffre": {
+    "v": "5,6 ×",
+    "t": "l'écart de prix entre le plus abordable et le plus cher des trois mocassins « 180 » de Weston : 480 € (Blake), 820 € (Goodyear), 2 690 € (cousu norvégien à la main), boutique européenne, 30/11/2026."
+   },
+   "paras": [
+    "Retourne une chaussure et regarde la tranche de la semelle. Selon les paires, tu verras deux rangées de points, une seule, ou rien du tout. Ce détail raconte comment le dessus de la chaussure, la tige, tient à la semelle : c'est ce qu'on appelle le montage. Il y a six noms à connaître : collé, cousu-collé, Blake, Blake-rapid, Goodyear et norvégien, plus le cousu main des ateliers.",
+    "Le Goodyear est la référence des chaussures de ville solides. Une bande de cuir, la trépointe, est cousue à la tige et à une bandelette collée sous la première, puis la semelle est cousue à cette trépointe : deux coutures séparées, avec du liège dans le creux. Le principe de la machine date de 1862 (Auguste Destouy) et un brevet de 1869 est attaché à Charles Goodyear Jr, le fils de l'inventeur du caoutchouc vulcanisé. Avant la machine, on cousait la trépointe à la main, une technique qui remonte à 1500 environ.",
+    "Son grand intérêt est le ressemelage. Quand la semelle est usée, le cordonnier la découd de la trépointe sans toucher à la tige. Shoegazing parle de quelques ressemelages jusqu'à six ou sept selon l'usage et le soin, car chaque nouvelle couture fatigue la trépointe. Crockett & Jones affirme qu'une paire peut être refaite jusqu'à quatre fois : c'est la parole de la marque.",
+    "Le Blake date de 1856, brevet de Lyman Reed Blake revendu ensuite à Gordon McKay. Une seule couture traverse la semelle d'usure, la première et la tige, ce qui donne une chaussure plus fine, plus légère et plus souple. Le revers : la couture laisse passer l'eau, et le ressemelage demande une machine spéciale, avec de un ou deux à quatre ou cinq ressemelages selon Shoegazing. Le Blake-rapid ajoute une semelle intermédiaire, façon Goodyear : plus étanche, un peu moins souple, mais sa définition change selon les marques.",
+    "Le norvégien montre deux lignes de points à l'extérieur, comme sur les bottes de montagne. Paraboot dit que la position de la trépointe rend la chaussure plus étanche, c'est une revendication, et Crockett & Jones parle de « storm welt » pour ses bottes et son derby de campagne. Le cousu main, l'ancêtre du Goodyear, se ressemelle presque sans limite. Le collé est le plus économique : la semelle est collée à la tige, on peut parfois la remplacer, jamais la recoudre.",
+    "Le mot « cousu-collé » n'a pas de définition fixe : on le rattache surtout au Blake, donc demande toujours de quel montage on parle. Pour voir ce que ça change au prix, regarde Weston, qui garde le nom « 180 » pour trois mocassins. Le 180 Léger, monté Blake avec une semelle de gomme très légère, est à 480 €, le 180 Mohican, monté Goodyear à semelle de cuir, à 820 €, et le 180 Chasse, cousu norvégien à la main, à 2 690 €. Ce ne sont pas des jumeaux, le cuir et les détails changent aussi : la couture n'explique qu'une partie de l'écart."
+   ],
+   "tableau": {
+    "cols": [
+     "Montage",
+     "Ressemelage"
+    ],
+    "rows": [
+     [
+      "Goodyear",
+      "Facile, 6 à 7 fois au plus"
+     ],
+     [
+      "Blake",
+      "Possible, machine spéciale"
+     ],
+     [
+      "Blake-rapid",
+      "Moyen"
+     ],
+     [
+      "Norvégien",
+      "Pour spécialistes"
+     ],
+     [
+      "Cousu main",
+      "Presque illimité"
+     ],
+     [
+      "Collé",
+      "On remplace, on ne recoud pas"
+     ]
+    ]
+   },
+   "note": "À savoir : les dates varient : Goodyear 1862 (principe), 1869 (brevet de Goodyear Jr), 1871 (Crockett & Jones), 1875 à 1876 (Paraboot), et une page Fiddlebase soutient même que Goodyear Jr n'a pas inventé la machine. « Blake-rapid » et « cousu-collé » n'ont pas de définition commune. Les nombres de ressemelages sont ceux d'un blog, pas d'un test.",
+   "citation": "Regarde la tranche de la semelle avant de regarder le prix.",
+   "quiz": [
+    {
+     "q": "Quel montage se reconnaît à ses deux lignes de points visibles à l'extérieur ?",
+     "options": [
+      "Goodyear",
+      "Norvégien",
+      "Collé"
+     ],
+     "bonne": 1,
+     "ok": "Le norvégien : la trépointe est à l'extérieur, avec ses deux lignes de coutures bien visibles.",
+     "ko": "Non : c'est le norvégien. Sur un Goodyear classique, les coutures sont cachées sous la trépointe."
+    },
+    {
+     "q": "Vrai ou faux : le nom Goodyear vient du caoutchouc vulcanisé inventé par Charles Goodyear Jr.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : le père a inventé la vulcanisation, le fils la technique de couture de la trépointe.",
+     "ko": "Non : Goodyear père a inventé le caoutchouc vulcanisé. Goodyear Jr est le fils, associé à la machine à coudre la trépointe."
+    },
+    {
+     "q": "Lequel de ces montages est le plus fin, le plus léger et le plus souple, mais le moins étanche ?",
+     "options": [
+      "Blake",
+      "Goodyear",
+      "Norvégien"
+     ],
+     "bonne": 0,
+     "ok": "Le Blake : une seule couture, pas de trépointe, donc plus souple et plus léger, mais l'eau passe plus facilement.",
+     "ko": "Non : c'est le Blake. Le Goodyear et le norvégien ajoutent une trépointe, donc plus d'épaisseur et plus d'étanchéité."
+    }
+   ],
+   "versus": [
+    {
+     "src": "goodyear-welt.jpg",
+     "cap": "Une botte brune à semelle crème vue de profil : la trépointe, cette bande de cuir cousue, court entre la tige et la semelle. Photo : Best For My Feet, CC BY-SA 4.0"
+    },
+    {
+     "src": "goodyear-coupe.jpg",
+     "cap": "La même idée en coupe, dans un manuel de pied et de chaussage : la tige, la trépointe, la semelle et le remplissage (exagéré sur le schéma). Schéma : William Leake Mann et Spencer Augustus Folsom, domaine public"
+    }
+   ]
+  },
+  {
+   "titre": "Cuir",
+   "accroche": "« Cuir véritable » ne veut presque rien dire, « pleine fleur » veut dire quelque chose.",
+   "chiffre": {
+    "v": "10 à 90 %",
+    "t": "de fibres de cuir dans un « cuir reconstitué » : des chutes broyées collées avec du polyuréthane ou du latex (Wikipédia)."
+   },
+   "paras": [
+    "Une peau se coupe en couches, comme un millefeuille. Au-dessus, la fleur : la surface, celle qui portait les poils, avec son grain serré. En dessous, la croûte, plus lâche. Tout le vocabulaire des cuirs de chaussures décrit simplement ce que l'on a fait de ces couches.",
+    "Le cuir pleine fleur garde toute la fleur, sans rien retirer à la surface : les pores et les petits défauts restent, et il prend une patine avec le temps. Wikipédia le classe en général comme la meilleure qualité. La fleur corrigée fait l'inverse : on ponce la surface pour effacer les défauts, puis on teint et on gaufre un grain artificiel. Elle est plus uniforme, mais ce n'est plus la surface naturelle de la peau.",
+    "Le piège, c'est l'étiquette « cuir véritable ». Ce n'est pas un grade : l'expression ne désigne aucune qualité précise et recouvre souvent du split, la partie du dessous, très travaillé. Plus bas encore, le cuir reconstitué mélange des chutes broyées avec du polyuréthane ou du latex, avec de 10 % à 90 % de fibres de cuir. En France, un décret de 2010 réserve le mot « cuir » à la fleur, mais il exclut les chaussures, qui dépendent d'un autre texte, de 1996.",
+    "Pour les chaussures, ce texte de 1996 transpose une directive européenne de 1994. Il demande d'indiquer la matière de la tige, de la doublure, de la première de propreté et de la semelle d'usure, par un mot ou par un pictogramme. Retiens la méthode : lis la tige, la doublure et la semelle, pas seulement le mot « cuir » sur la boîte. Je n'ai pas lu le texte complet, donc je n'en donne pas les seuils.",
+    "Quelques mots de boutique pour finir. Le veau est le cuir d'un jeune bovin, matière de la plupart des souliers de ville. Le box calf est un veau lisse et brillant, tanné au chrome d'après des sources de maroquinerie, attribué à un cordonnier anglais, Joseph Box, mais les dates varient. Le tannage compte aussi : le chrome prend environ un jour, le végétal des semaines pour un cuir de semelle selon Shoegazing, et Weston dit employer pour ses semelles un tannage végétal « extra-lent », c'est sa revendication."
+   ],
+   "tableau": {
+    "cols": [
+     "Mot",
+     "Ce que ça dit"
+    ],
+    "rows": [
+     [
+      "Pleine fleur",
+      "Surface intacte"
+     ],
+     [
+      "Fleur corrigée",
+      "Surface poncée, grain gaufré"
+     ],
+     [
+      "Croûte, split",
+      "Le dessous de la peau"
+     ],
+     [
+      "Cuir reconstitué",
+      "Chutes collées"
+     ],
+     [
+      "« Cuir véritable »",
+      "Aucune qualité précise"
+     ]
+    ]
+   },
+   "note": "À savoir : le décret français de 2010 ne couvre pas les chaussures, et je n'ai pas lu le texte de 1996. Pour le box calf, les sources se contredisent sur l'époque (années 1890 ou début du XXe siècle) et même sur le tannage. « Veau » est un mot de marque : il n'indique ni le grain ni la qualité.",
+   "citation": "Pleine fleur dit quelque chose. « Cuir véritable » ne dit rien.",
+   "quiz": [
+    {
+     "q": "Laquelle de ces appellations désigne un grade précis de cuir ?",
+     "options": [
+      "Cuir véritable",
+      "Pleine fleur",
+      "Cuir de qualité"
+     ],
+     "bonne": 1,
+     "ok": "Pleine fleur : toute la fleur est gardée, sans retirer la surface.",
+     "ko": "Non : « cuir véritable » n'est pas un grade, Wikipédia le dit expressément. Seule « pleine fleur » décrit une couche précise."
+    },
+    {
+     "q": "Vrai ou faux : « cuir véritable » sur une étiquette garantit un cuir pleine fleur.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : l'expression ne décrit aucun grade et recouvre souvent du split très travaillé.",
+     "ko": "Non : « cuir véritable » ne garantit rien, souvent du split très travaillé."
+    },
+    {
+     "q": "Que fait-on à un cuir à fleur corrigée ?",
+     "options": [
+      "On ponce la surface pour effacer les défauts",
+      "On ajoute une couche de chrome",
+      "On le trempe dans de l'huile"
+     ],
+     "bonne": 0,
+     "ok": "On ponce la surface, puis on teint et on gaufre un grain régulier.",
+     "ko": "Non : on ponce la surface pour effacer les défauts, puis on teint et on gaufre un grain."
+    }
+   ]
+  },
+  {
+   "titre": "Peaux",
+   "accroche": "Le daim, le nubuck et le cordovan sont trois cuirs à part, et aucun ne se soigne comme un veau lisse.",
+   "chiffre": {
+    "v": "½ an",
+    "t": "de tannage pour le shell cordovan, six mois selon Horween ; le chrome d'un cuir de veau classique prend environ un jour."
+   },
+   "paras": [
+    "Le daim est le dessous d'une peau : on prend la face côté chair d'un split et on la brosse pour obtenir un velours. Le nubuck est l'inverse, du cuir pleine fleur poncé du côté de la fleur, ce qui donne aussi un velours. Les deux boivent l'eau et les taches plus facilement qu'un cuir lisse. D'où le seul cas où un spray d'imperméabilisation est conseillé : daim et nubuck, jamais le cuir lisse ordinaire.",
+    "Après une sortie sous la neige, Shoegazing conseille pour le daim et le nubuck d'appliquer le produit anti-sel avec une brosse, puis, une fois sec, un spray nourrissant, puis un spray imperméabilisant. Chez Meermin, une brosse à daim coûte 10 € et un produit de rénovation 14 €. L'entretien coûte peu à côté d'une paire à plus de 200 €.",
+    "Le cordovan, lui, ne ressemble à aucun autre cuir. Ce n'est pas la peau du cheval mais une membrane, le « shell », qui se trouve sous la peau de la croupe. Il est lisse, sans grain, et il ride en vagues au lieu de se plier en plis nets. Son nom vient de Córdoba, en Espagne, où ce cuir était déjà travaillé.",
+    "Horween, à Chicago, dit le tanner pendant six mois et se présente comme le dernier producteur d'Amérique du Nord. Alden, fondée en 1884 dans le Massachusetts, est son plus gros client de cordovan depuis 1930. Le prix suit : chez Meermin, un mocassin en cordovan coûte 330 à 375 € contre 205 à 220 € en veau. Chez Crockett & Jones, le derby Pembroke est à 1 150 € en cordovan, contre 675 à 750 € en daim ou en cuir grainé.",
+    "L'entretien du cordovan est précis. Nick Horween, de la famille de la tannerie, brosse longuement au crin, passe un voile de crème neutre tous les 10 à 15 ports, la laisse poser au moins dix minutes, puis lustre à sec. Une tache d'eau s'efface en général en continuant à porter la paire, ou en remouillant tout le soulier avant de le sécher sur embauchoirs. « Résistant à l'eau » ne veut pas dire imperméable, précise Gentleman's Gazette."
+   ],
+   "tableau": {
+    "cols": [
+     "Peau",
+     "Premier réflexe"
+    ],
+    "rows": [
+     [
+      "Daim, nubuck",
+      "Brosse, puis spray"
+     ],
+     [
+      "Cordovan",
+      "Brosse crin, crème neutre"
+     ],
+     [
+      "Veau lisse",
+      "Brosse, crème, cirage"
+     ]
+    ]
+   },
+   "note": "À savoir : combien de paires un cheval donne-t-il ? Horween parle de deux pièces ovales, Gentleman's Gazette d'une coquille et demie par paire : je ne donne pas de chiffre. Même désaccord sur la durée de tannage : Horween dit six mois, un article décrit 30 jours puis 30 jours en cuve. Les prix du cordovan comparent des modèles proches, pas identiques.",
+   "citation": "Daim : un spray. Cordovan : une brosse. Lisse : une crème.",
+   "quiz": [
+    {
+     "q": "Quelle peau est faite d'une membrane située sous la peau de la croupe du cheval ?",
+     "options": [
+      "Le nubuck",
+      "Le cordovan",
+      "Le daim"
+     ],
+     "bonne": 1,
+     "ok": "Le cordovan : le « shell », un tissu sous la peau de la croupe, pas la peau elle-même.",
+     "ko": "Non : c'est le cordovan. Le daim et le nubuck viennent de peaux de bovins, le cordovan d'une membrane de cheval."
+    },
+    {
+     "q": "Vrai ou faux : le nubuck est le dessous d'un split, comme le daim.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : le nubuck est du cuir pleine fleur poncé côté fleur. Le daim vient du dessous d'un split.",
+     "ko": "Non : le nubuck est de la pleine fleur poncée, pas un dessous de split."
+    },
+    {
+     "q": "Sur lequel de ces cuirs un spray imperméabilisant est-il déconseillé ?",
+     "options": [
+      "Daim",
+      "Nubuck",
+      "Veau lisse ordinaire"
+     ],
+     "bonne": 2,
+     "ok": "Le veau lisse ordinaire : le spray est réservé au daim et au nubuck.",
+     "ko": "Non : le spray se réserve précisément au daim et au nubuck. C'est le veau lisse ordinaire qui n'en veut pas."
+    }
+   ],
+   "versus": [
+    {
+     "src": "chelsea-daim.jpg",
+     "cap": "Une Chelsea boot en daim brun : un velours qu'on brosse et qu'on protège au spray. Photo : Reinthal, CC BY-SA 4.0"
+    },
+    {
+     "src": "chelsea-noire.jpg",
+     "cap": "Une Chelsea boot noire en cuir lisse, qui se nourrit à la crème et se protège à la cire. Photo : Reinthal, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "titre": "Semelle",
+   "accroche": "La semelle décide de la pluie, du bruit sur le trottoir et du nombre de vies de ta paire.",
+   "chiffre": {
+    "v": "0 °C",
+    "t": "sous cette température, une semelle Dainite durcit et devient glissante (Shoegazing)."
+   },
+   "paras": [
+    "La semelle de cuir est la plus classique : elle est tannée à l'écorce de chêne, pendant deux ans autrefois et parfois six mois aujourd'hui, d'après Shoegazing. Elle devient souple en la portant et laisse respirer le pied. Son défaut : elle absorbe l'eau, glisse quand elle est neuve et s'use plus vite mouillée. Pour la pluie fréquente, les blogs spécialisés recommandent plutôt du caoutchouc.",
+    "Le caoutchouc se décline en familles. La gomme « city », comme les R1 ou les Wensum, est fine et ressemble à du cuir de profil, avec une meilleure adhérence au mouillé. Le topy est une fine pièce de caoutchouc collée sur une semelle de cuir : le nom vient d'une société française, Topy. Le crêpe, du caoutchouc naturel, est très confortable mais s'use vite, et son adhérence est imprévisible.",
+    "Le Dainite est une marque : c'est le nom du produit de la société britannique Harboro Rubber, une semelle de caoutchouc à picots. Elle est très résistante, mais elle durcit et glisse sous 0 °C. Le Ridgway, du même fabricant, accroche bien dans les bois et sur la glace, mais la neige s'y tasse. Chez Crockett & Jones, la Chelsea 5 en veau ciré, à semelle Dainite, coûte 760 €, et le derby Coniston, Dainite aussi avec un « storm welt », 770 €.",
+    "Le Commando est la semelle à gros crampons. Vibram, la société italienne fondée par Vitale Bramani, a lancé en 1937 la première semelle crantée en caoutchouc, la Carrarmato, « chenille de char », après la mort de six de ses amis alpinistes en 1935, en partie attribuée à des chaussures inadaptées. Elle est faite pour les bottes et les chaussures costaudes : excellente dans les bois, mais la neige s'y tasse, surtout au talon. Itshide en a sorti une réplique, nommée Commando, en 1940.",
+    "Attention au séchage. Le caoutchouc laisse l'humidité sortir plus lentement par le dessous : Shoegazing conseille deux jours de repos après de longues journées d'hiver sur semelle de gomme. Côté budget, refaire une semelle chez Crockett & Jones coûte 210 € en cuir simple comme en caoutchouc simple, et 220 € en double. Choisir une semelle, c'est donc choisir où tu veux dépenser : au départ ou au ressemelage."
+   ],
+   "tableau": {
+    "cols": [
+     "Semelle",
+     "Sous la pluie"
+    ],
+    "rows": [
+     [
+      "Cuir",
+      "À éviter : absorbe, glisse"
+     ],
+     [
+      "City",
+      "Mieux que le cuir"
+     ],
+     [
+      "Dainite",
+      "Bien, pas sous 0 °C"
+     ],
+     [
+      "Commando",
+      "Bien, plus rustique"
+     ],
+     [
+      "Crêpe",
+      "Variable, s'use vite"
+     ]
+    ]
+   },
+   "note": "À savoir : les avis sur Dainite et Commando viennent surtout de blogs et de revendeurs de chaussures, pas de tests indépendants. Le « Prime » et le « Super prime » des cuirs de semelle sont des qualités de fabricants, pas une norme. Mes sources ne chiffrent pas l'adhérence au mouillé.",
+   "citation": "Pluie : gomme. Sec et habillé : cuir.",
+   "quiz": [
+    {
+     "q": "Sous quelle température une semelle Dainite durcit-elle et glisse-t-elle, selon Shoegazing ?",
+     "options": [
+      "Sous 0 °C",
+      "Sous 15 °C",
+      "Au-dessus de 30 °C"
+     ],
+     "bonne": 0,
+     "ok": "Sous 0 °C : la gomme durcit et devient glissante.",
+     "ko": "Non : c'est sous 0 °C que la gomme Dainite durcit et glisse."
+    },
+    {
+     "q": "Quelle semelle est décrite comme très confortable mais vite usée ?",
+     "options": [
+      "Le crêpe, en caoutchouc naturel",
+      "Le Carrarmato de Vibram",
+      "Le cuir tanné à l'écorce"
+     ],
+     "bonne": 0,
+     "ok": "Le crêpe : confortable, mais il s'use vite, avec une adhérence imprévisible.",
+     "ko": "Non : c'est le crêpe, un caoutchouc naturel. Le Carrarmato est une semelle à crampons, faite pour durer."
+    },
+    {
+     "q": "Vrai ou faux : chez Crockett & Jones, refaire une semelle de cuir simple coûte moins cher qu'une semelle de caoutchouc simple.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : 210 € dans les deux cas (boutique européenne, 30/11/2026).",
+     "ko": "Non : les deux coûtent 210 €. Le double passe à 220 €."
+    }
+   ],
+   "photo": {
+    "src": "cj-dalton.jpg",
+    "cap": "Une richelieu noire Crockett & Jones (modèle Dalton) retournée : semelle de cuir cousue, talon clair, et un embauchoir dans le talon. Photo : OlafJanssen, CC BY-SA 3.0"
+   }
+  },
+  {
+   "titre": "Formes",
+   "accroche": "Une chaussure se construit autour d'un bloc de bois, la forme, et c'est elle qui décide si ça te va.",
+   "chiffre": {
+    "v": "15 mm",
+    "t": "de plus que ton pied : la longueur intérieure d'un soulier selon Wikipédia (pointures)."
+   },
+   "paras": [
+    "La forme est le bloc de bois (ou de plastique) autour duquel on monte la tige. Elle donne à la chaussure son bout, son talon, sa cambrure. Deux modèles d'une même marque, montés sur deux formes différentes, ne tombent pas pareil. Sur la photo, des formes de bois suspendues à une barre.",
+    "La pointure ne mesure pas ton pied. En Europe, on compte en points de Paris, de 2/3 de centimètre, et la forme est en général environ deux points plus longue que le pied. Le Royaume-Uni compte en « orges » de 1/3 de pouce, et les États-Unis décalent encore l'échelle : une même chaussure est marquée 13 aux États-Unis et 12 au Royaume-Uni. Les tableaux de conversion trouvés sur le web, rappelle Wikipédia, contiennent souvent des erreurs évidentes.",
+    "La largeur est l'autre variable : J.M. Weston vend la même pointure en plusieurs largeurs, de A à F, et Regal, au Japon, fabrique la plupart des modèles que j'ai lus en largeur EE. Mais un E ne vaut pas forcément le E d'une autre marque. Essaie toujours, et note la pointure et la largeur qui t'allaient dans chaque marque.",
+    "Le bout, rond, amande ou biseauté, est surtout une affaire d'allure plus que d'ajustement, selon Shoegazing. Ce qui compte pour le confort, c'est le talon, le cou-de-pied et la largeur. Et plus la chaussure est ajustée sans te serrer, moins il y a de cuir à plier, donc moins de plis : c'est un argument d'achat concret.",
+    "Reste le modèle. L'oxford, qu'on appelle richelieu en France, a le laçage fermé : les pattes percées d'œillets sont cousues sous l'empeigne. La derby a le laçage ouvert : ces pattes sont cousues par-dessus. L'oxford descend des « Oxonians », demi-bottes à fentes populaires à Oxford vers 1800 ; la derby était une botte de sport et de chasse dans les années 1850, avant de passer en ville vers 1900.",
+    "Deux autres classiques se passent de lacets. La Chelsea, bottine à panneaux élastiques, est attribuée au cordonnier de la reine Victoria, Joseph Sparkes Hall, et n'a existé que grâce au caoutchouc vulcanisé de Goodyear. Le mocassin a son propre cours dans le hub : « Le mocassin, 1 500 ans sans lacets », je n'en recopie pas l'histoire."
+   ],
+   "tableau": {
+    "cols": [
+     "Pointure",
+     "Équivalence"
+    ],
+    "rows": [
+     [
+      "1 point de Paris",
+      "2/3 de cm"
+     ],
+     [
+      "1 orge britannique",
+      "1/3 de pouce"
+     ],
+     [
+      "Forme contre pied",
+      "Environ 2 points de plus"
+     ],
+     [
+      "Cavité contre pied",
+      "Environ 15 mm de plus"
+     ],
+     [
+      "Largeur E",
+      "Varie selon la marque"
+     ]
+    ]
+   },
+   "note": "À savoir : l'origine du mot « Oxford » est discutée (étudiants d'Oxford ou référence à Balmoral, selon Wikipédia). L'écart de 15 mm vient de Wikipédia, qui s'appuie sur des tableaux de fabricants : ce n'est pas une norme. La remarque sur le bout (esthétique, pas ajustement) vient d'un blog, lue dans un résumé.",
+   "citation": "La pointure est un point de départ, la forme est la vraie taille.",
+   "quiz": [
+    {
+     "q": "Combien mesure un point de Paris ?",
+     "options": [
+      "2/3 de centimètre",
+      "1 centimètre",
+      "1/3 de pouce"
+     ],
+     "bonne": 0,
+     "ok": "2/3 de centimètre. Le 1/3 de pouce, c'est l'orge britannique.",
+     "ko": "Non : 2/3 de centimètre. Le tiers de pouce est l'unité britannique, l'orge."
+    },
+    {
+     "q": "Quel laçage a une oxford ?",
+     "options": [
+      "Fermé : les pattes sont cousues sous l'empeigne",
+      "Ouvert : les pattes sont par-dessus",
+      "Pas de lacets"
+     ],
+     "bonne": 0,
+     "ok": "Fermé : les pattes percées d'œillets sont cousues sous l'empeigne.",
+     "ko": "Non : l'oxford est fermé. Le laçage ouvert, c'est la derby."
+    },
+    {
+     "q": "Lequel de ces modèles se met sans lacets grâce à des panneaux élastiques ?",
+     "options": [
+      "La derby",
+      "La Chelsea",
+      "L'oxford"
+     ],
+     "bonne": 1,
+     "ok": "La Chelsea : elle doit son élastique au caoutchouc vulcanisé de Goodyear.",
+     "ko": "Non : c'est la Chelsea. La derby et l'oxford ont des lacets."
+    }
+   ],
+   "photo": {
+    "src": "embauchoirs.jpg",
+    "cap": "Des formes en bois à chaussures suspendues à une barre : chaque forme a une pointure et une largeur précises. Photo : Jeremy Engleman, CC BY-SA 2.0"
+   },
+   "versus": [
+    {
+     "src": "wingoxford.jpg",
+     "cap": "Une oxford noire à bout fleuri (full brogue, avec ses perforations en médaillon) et un embauchoir dans le talon : les pattes de lacets sont cousues sous l'empeigne, c'est un laçage fermé. Photo : Elcobbola, domaine public"
+    },
+    {
+     "src": "derby-cuir.jpg",
+     "cap": "Une derby brune en cuir lisse, à semelle de gomme crantée : les pattes de lacets sont cousues par-dessus, c'est un laçage ouvert. Photo : Ch Th Jo, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "titre": "Dégâts",
+   "accroche": "Quatre choses abîment une paire : le pli, le sel, l'eau et la chaleur.",
+   "chiffre": {
+    "v": "à vie",
+    "t": "durée d'un pli : les fibres cassées ne se réparent pas, on peut seulement le masquer (Shoegazing)."
+   },
+   "paras": [
+    "Le pli d'abord, parce qu'il est inévitable. Quand le cuir se plie, ses fibres se cassent à cet endroit, et il devient plus souple ; la prochaine fois, il se pliera au même endroit. L'eau ou la chaleur ne le font pas disparaître, elles le masquent, et la chaleur fatigue la matière. Ce qui aide : des embauchoirs en bois posés tout de suite, qui étirent la semelle, et une chaussure ajustée, qui laisse moins de cuir à plier.",
+    "Le sel de déneigement est l'ennemi de l'hiver. Il crée une tache blanche, mais le vrai danger est qu'il dessèche le cuir jusqu'à le fendre. Après la sortie, Shoegazing conseille d'essuyer au chiffon humide tiède, du haut vers la semelle, puis de repasser le long du bord de semelle en rinçant le chiffon. Nick Horween en fait autant à la fin de chaque journée d'hiver.",
+    "Si des traces blanches restent, le même blog propose un mélange à parts égales d'eau, de vinaigre et de citron, appliqué au chiffon. Le point le plus important : ne mets ni crème, ni cire, ni spray tant que tout le sel n'est pas parti. Sinon tu l'enfermes sous le produit et il continue de ronger le cuir. Certains guides notent que le vinaigre dessèche aussi : essaie sur un coin caché, puis nourris le cuir.",
+    "L'eau et la chaleur vont ensemble. Loake conseille d'éviter l'exposition excessive à l'eau et de laisser sécher naturellement, avec du papier journal froissé dans la chaussure. Le radiateur est tentant et mauvais : des températures élevées rendent le cuir et la semelle cassants. Un cordovan mouillé se sèche à l'abri de la chaleur et de l'air qui bouge, sur embauchoirs.",
+    "Le dernier dégât est un dégât d'attente : ressemeler trop tard. Loake conseille de ressemeler dès que la semelle montre des signes d'usure, avant que l'usure atteigne la structure interne. Shoegazing dit la même chose avec d'autres mots : quand le bout touche la trépointe ou qu'un trou se forme sous la plante du pied, il faut y aller. Une semelle percée peut abîmer l'intérieur de la chaussure."
+   ],
+   "tableau": {
+    "cols": [
+     "Dégât",
+     "Premier geste"
+    ],
+    "rows": [
+     [
+      "Pli",
+      "Embauchoirs tout de suite"
+     ],
+     [
+      "Sel",
+      "Chiffon humide, haut en bas"
+     ],
+     [
+      "Eau",
+      "Papier journal, air libre"
+     ],
+     [
+      "Chaleur",
+      "Jamais de radiateur"
+     ],
+     [
+      "Semelle usée",
+      "Ressemeler avant la première"
+     ]
+    ]
+   },
+   "note": "À savoir : « jamais de radiateur » est un conseil de Loake (une marque), appuyé par Horween pour le cordovan ; aucune source lue ne chiffre la température. Le mélange eau, vinaigre et citron vient de Shoegazing, qui ne signale pas le risque de dessèchement noté par d'autres guides.",
+   "citation": "Essuie le sel le soir même, avant de cirer quoi que ce soit.",
+   "quiz": [
+    {
+     "q": "Que fait la chaleur d'un radiateur à une paire en cuir, selon Loake ?",
+     "options": [
+      "Elle la rend cassante",
+      "Elle la nourrit",
+      "Elle la rend imperméable"
+     ],
+     "bonne": 0,
+     "ok": "Des températures élevées rendent le cuir et la semelle cassants.",
+     "ko": "Non : selon Loake, la chaleur rend le cuir et la semelle cassants."
+    },
+    {
+     "q": "Vrai ou faux : on peut cirer tout de suite une chaussure salée pour la protéger.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : il faut retirer tout le sel d'abord, sinon il reste enfermé sous le produit.",
+     "ko": "Non : cirer avant d'avoir enlevé tout le sel l'enferme, et il continue d'abîmer le cuir."
+    },
+    {
+     "q": "Un pli profond apparaît au cou-de-pied. Que peut-on faire ?",
+     "options": [
+      "Le faire disparaître à l'eau chaude",
+      "Le ralentir avec des embauchoirs et un bon ajustement, sans l'effacer",
+      "Le repasser à la vapeur"
+     ],
+     "bonne": 1,
+     "ok": "Les fibres sont cassées : on peut seulement limiter les plis suivants.",
+     "ko": "Non : l'eau ou la chaleur masquent le pli sans le réparer, et la chaleur fatigue la matière."
+    }
+   ]
+  },
+  {
+   "titre": "Soin",
+   "accroche": "Le cirage ne sert pas qu'à briller : la crème soigne, la cire protège, la brosse fait la moitié du travail.",
+   "chiffre": {
+    "v": "5 à 10",
+    "t": "ports entre deux passages de crème et de cire, selon l'usage (Shoegazing)."
+   },
+   "paras": [
+    "Le geste le plus rentable ne coûte presque rien : brosser. Après chaque port, un coup de brosse en crin, ou de chiffon humide, retire la poussière qui abîme le cuir. Le kit de base de Meermin tient en quelques lignes : brosse moyenne 9 €, cirage 7 €, crème 9,50 €, embauchoirs en hêtre 35 €.",
+    "Ensuite, deux produits, qui ne font pas la même chose. La crème est « caring, protective », dit Shoegazing : elle nourrit, protège, recolore et cache les rayures. Le cirage, la cire, apporte un peu de soin mais surtout de la brillance et une barrière dure contre la pluie et les rayures. Loake conseille la crème neutre pour l'entretien courant et une cire ou du dubbin pour les cuirs cirés.",
+    "Wikipédia décrit un cirage : de la cire, un solvant et un peu de colorant, 2 à 3 % seulement pour le colorant. La crème est une émulsion à base d'eau ou d'huile. Le cirage liquide, lui, contient très peu de cire : un usage prolongé peut dessécher le cuir et le faire craquer. Pour un soulier que tu veux garder, prends de la crème et de la cire, pas du liquide.",
+    "Combien de fois ? Shoegazing donne un rythme : un passage de crème et de cire tous les 5 à 10 ports, un entretien plus complet tous les 3 à 4 mois, un nettoyage complet pour repartir de zéro environ une fois par an. C'est un rythme de blog, à ajuster selon la pluie et le cuir. Pour le cordovan, Horween dit : brosser beaucoup, crème neutre tous les 10 à 15 ports.",
+    "Les produits de marque coûtent plus cher que le kit de base : Crockett & Jones vend un Pommadier à 22 € et un Renovator à 24 ou 25 €, Meermin une pommade Burgol à 14,50 €. Je n'ai pas de test comparatif qui dise si le surcoût se voit sur le cuir : c'est un point à tester toi-même sur une vieille paire.",
+    "Reste l'entretien de la semelle, c'est-à-dire le ressemelage. Chez Crockett & Jones, refaire une semelle coûte 210 à 230 € selon le type, plus 60 € pour une re-finition et 60 € pour changer la première. Un cordonnier indépendant comptait en Europe vers 2019 environ 170 € pour un ressemelage Goodyear complet, 130 € en Blake et 20 à 30 € pour un talon (chiffres de Shoegazing, à vérifier chez le tien). Paraboot dit réparer chez lui depuis plus de cinquante ans, et Weston remonter environ 10 000 paires par an à Limoges : ce sont des chiffres de marque."
+   ],
+   "tableau": {
+    "cols": [
+     "Produit",
+     "Rôle"
+    ],
+    "rows": [
+     [
+      "Brosse crin",
+      "Poussière, après chaque port"
+     ],
+     [
+      "Crème neutre",
+      "Nourrit, protège, recolore"
+     ],
+     [
+      "Cirage, cire",
+      "Brillance, barrière à la pluie"
+     ],
+     [
+      "Cirage liquide",
+      "Rapide, dessèche à la longue"
+     ],
+     [
+      "Embauchoirs",
+      "Forme pendant le séchage"
+     ]
+    ]
+   },
+   "note": "À savoir : les pourcentages de Wikipédia sur la composition du cirage (cire 20 à 40 %, solvant environ 70 %, colorants 2 à 3 %) dépassent 100 % ensemble : je n'en retiens que l'ordre de grandeur. Les rythmes d'entretien viennent d'un blog. Les prix de ressemelage de 2019 sont anciens, ceux de Crockett & Jones sont du 30/11/2026.",
+   "citation": "La crème soigne. La cire protège. La brosse fait le reste.",
+   "quiz": [
+    {
+     "q": "Quel produit forme une barrière dure contre la pluie et les rayures ?",
+     "options": [
+      "La crème",
+      "La cire (le cirage)",
+      "La brosse"
+     ],
+     "bonne": 1,
+     "ok": "La cire : un peu de soin, surtout de la brillance et une barrière dure.",
+     "ko": "Non : c'est la cire. La crème nourrit et recolore, la brosse nettoie."
+    },
+    {
+     "q": "Quand faut-il ressemeler, selon Loake ?",
+     "options": [
+      "Quand la semelle montre des signes d'usure, avant la première",
+      "Quand la tige se fend",
+      "Jamais : on rachète une paire"
+     ],
+     "bonne": 0,
+     "ok": "Dès que la semelle s'use, avant que l'usure atteigne la structure interne.",
+     "ko": "Non : Loake dit de ressemeler avant que l'usure atteigne la structure interne de la chaussure."
+    },
+    {
+     "q": "Vrai ou faux : le cirage liquide du commerce est idéal pour un usage de tous les jours.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : peu de cire, et à la longue il peut dessécher le cuir et le faire craquer.",
+     "ko": "Non : Wikipédia prévient que son usage prolongé peut dessécher le cuir."
+    }
+   ],
+   "photo": {
+    "src": "cirage.jpg",
+    "cap": "Une boîte ouverte de crème d'imprégnation pour cuirs (75 ml) : le genre de produit qui protège le cuir contre l'eau. Photo : D-Kuru, CC BY-SA 3.0 AT"
+   }
+  },
+  {
+   "titre": "Trio",
+   "accroche": "Ville sèche, pluie, week-end : trois paires qui ne se marchent pas dessus.",
+   "chiffre": {
+    "v": "48 h",
+    "t": "de repos pour chaque paire quand tu changes de paire chaque jour avec trois paires (24 h avec deux)."
+   },
+   "paras": [
+    "L'idée de départ de ce cours : un mocassin, une derby, une boots, et ton vestiaire de chaussures classiques est complet. C'est un raisonnement, pas une étude : aucune source ne teste le chiffre de trois. Ce qui le rend solide, ce sont les chapitres d'avant : avec trois paires, chacune repose deux jours, et chaque paire a une semelle adaptée à un usage.",
+    "Paire 1, la ville sèche. Un cuir lisse, brun foncé ou noir, une semelle de cuir : c'est la paire du bureau, du dîner, du costume. Chez Crockett & Jones, la richelieu Hallam en veau noir à semelle de cuir est à 720 €, et Meermin a des richelieus et des derbies en veau, cousus Goodyear pour plusieurs, de 200 à 220 €. Elle craint la pluie, tu le sais : c'est pour ça qu'il y a une deuxième paire.",
+    "Paire 2, la pluie : une semelle de gomme, de type Dainite ou city, et un cuir lisse ou ciré. La Chelsea 5 de Crockett & Jones, en veau ciré avec une semelle Dainite, 760 €, annonce dans sa fiche un veau ciré « pour ajouter de la résistance à l'eau ». Elle ne glisse pas comme une semelle de cuir, mais la Dainite durcit sous 0 °C. En noir et lisse, une Chelsea reste présentable en ville, c'est un avis.",
+    "Paire 3, le casual : le mocassin en cuir lisse brun ou en daim, ou la boots, la paire du week-end, de la marche, du voyage, souple et facile à enfiler. Le daim se brosse et se protège au spray, et Weston vend un 180 Léger de 480 €, monté Blake avec une semelle de gomme très légère. Pour l'histoire du mocassin, tout est dans le cours « Le mocassin, 1 500 ans sans lacets ».",
+    "Les trous de la règle, honnêtement : aucune des trois ne remplace une basket pour une grosse journée de marche ou du sport. Le très formel, smoking ou mariage strict, demande une richelieu noire : une derby noire passe dans la plupart des mariages, pas dans tous. Et en pleine canicule, un mocassin porté tous les jours ne sèche jamais : c'est le point faible de la rotation. Ces trois trous sont des avis de pratique, hérités du premier guide « 3 paires, toute l'année ? ».",
+    "Dernier piège : « trois paires » ne marche que si les caractéristiques sont bonnes. Trois paires en daim marron à semelle de cuir, et ta rotation meurt à la première pluie, avec rien de noir pour un enterrement. Ce n'est pas le nombre qui fait le vestiaire, c'est la couleur et la semelle."
+   ],
+   "tableau": {
+    "cols": [
+     "Paire",
+     "Caractéristiques"
+    ],
+    "rows": [
+     [
+      "Ville sèche",
+      "Cuir lisse, semelle de cuir"
+     ],
+     [
+      "Pluie",
+      "Cuir ciré, gomme city ou Dainite"
+     ],
+     [
+      "Casual",
+      "Mocassin ou daim, souple"
+     ],
+     [
+      "Trou 1",
+      "Sport, 20 000 pas"
+     ],
+     [
+      "Trou 2",
+      "Très formel : richelieu noire"
+     ]
+    ]
+   },
+   "note": "À savoir : « trois paires » est un avis, avec les limites dites plus haut. Les prix sont ceux des boutiques officielles de Crockett & Jones et de Meermin le 30/11/2026 ; le modèle de chaque paire n'est qu'un exemple pour fixer les idées, pas un conseil d'achat.",
+   "citation": "Ce n'est pas le nombre qui fait le vestiaire, c'est la couleur et la semelle.",
+   "quiz": [
+    {
+     "q": "Avec trois paires portées à tour de rôle, une par jour, combien de repos a chaque paire ?",
+     "options": [
+      "24 heures",
+      "48 heures",
+      "Une semaine"
+     ],
+     "bonne": 1,
+     "ok": "48 heures : chaque paire repose deux jours entre deux ports.",
+     "ko": "Non : avec trois paires, chacune repose deux jours, soit 48 heures. Deux paires donnent 24 heures."
+    },
+    {
+     "q": "Quelle paire du trio craint le plus la pluie ?",
+     "options": [
+      "La ville sèche, à semelle de cuir",
+      "La paire de pluie, en Dainite",
+      "Aucune"
+     ],
+     "bonne": 0,
+     "ok": "La semelle de cuir absorbe l'eau et s'use plus vite mouillée : c'est la paire de beau temps.",
+     "ko": "Non : c'est la semelle de cuir, qui absorbe l'eau. La paire de pluie a justement une semelle de gomme."
+    },
+    {
+     "q": "Vrai ou faux : la règle des trois paires a été validée par une étude.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : c'est un raisonnement appuyé sur les faits des chapitres précédents.",
+     "ko": "Non : aucune source lue ne teste le nombre de trois paires."
+    }
+   ],
+   "photo": {
+    "src": "penny-loafer.jpg",
+    "cap": "Un penny loafer brun de profil, avec un embauchoir à pommeau dans le talon : le profil de la paire casual. Photo : Wikipedia-ce, CC0"
+   }
+  },
+  {
+   "titre": "Marques",
+   "accroche": "Onze maisons, trois étages de prix, et une seule question à leur poser : comment la semelle est-elle cousue ?",
+   "chiffre": {
+    "v": "11",
+    "t": "marques : Clarks, Meermin, Red Wing, Loake, Carmina, Grenson, Paraboot, Crockett & Jones, Church's, Weston et Alden, des plus abordables aux plus chères."
+   },
+   "paras": [
+    "Une règle d'abord : sépare toujours trois choses, un fait (« Church's appartient à Prada depuis 1999 »), une revendication, ce que la marque dit d'elle-même (« leader mondial du norvégien », « plus de 200 opérations »), et un avis, celui d'un blog ou d'un revendeur. Dans ce chapitre, chaque phrase est de l'un de ces trois types, et je le dis quand ce n'est pas un fait.",
+    "Le bas de gamme sérieux commence chez Clarks, dont la Desert Boot en daim est à 130 à 150 € sur le site français de la marque. Meermin, à Inca, à Majorque, famille Albaladejo, fondée en 2001, fait des mocassins et des richelieus en veau, cousus Goodyear d'après la marque, de 200 à 220 €. Un point à connaître : la fabrication est partagée entre l'Espagne et l'Asie, une partie en Chine selon le blog Stitchdown. Red Wing, Minnesota, 1905, vend l'Iron Ranger 379 €* chez des revendeurs.",
+    "Le milieu de gamme réunit Loake, 1880, Kettering, entreprise familiale spécialisée dans les chaussures cousues Goodyear, dont l'Aldwych coûte 299 à 319 £ sur son site, soit environ 360 à 380 €. Carmina, dont l'atelier a été fondé en 1866 à Inca, fait surtout du Goodyear et quelques mocassins en Blake, de 275 à 420 € d'après une revue non datée. Grenson est une marque britannique : je n'ai pas trouvé de prix en euros. Paraboot, dans l'Isère, qui dit avoir commencé à Izeaux en 1908, vend son derby Michael cousu norvégien 485 €.",
+    "Le haut de gamme commence chez Crockett & Jones, Northampton, 1879, qui a installé des machines Goodyear en 1910 selon sa propre histoire : le penny loafer Boston 2 à semelle city coûte 695 €, la richelieu Hallam 720 € et le Pembroke en cordovan 1 150 €. Church's, 1873, à Prada depuis 1999, vend la Consul 173 940 €. J.M. Weston, Limoges, 1891, propose le 180 à 480, 820 ou 2 690 € selon le montage. Alden, Massachusetts, 1884, une centaine d'ouvriers, grand client du cordovan Horween depuis 1930 : je n'ai pas pu lire de prix officiel.",
+    "Un mot sur ce qu'il y a derrière les prix. Crockett & Jones dit « plus de 200 opérations » et jusqu'à huit semaines pour une paire : c'est une revendication que personne n'a mesurée dans ces sources. Paraboot se dit « leader mondial de la construction norvégienne » : même remarque. Ces maisons vendent aussi un service de réparation, qui fait partie du prix d'une paire censée durer : tu paies la paire et ses vies suivantes."
+   ],
+   "tableau": {
+    "cols": [
+     "Marque, modèle",
+     "Prix neuf (€)"
+    ],
+    "rows": [
+     [
+      "Clarks Desert Boot",
+      "130 à 150"
+     ],
+     [
+      "Meermin, mocassin Goodyear",
+      "205 à 220"
+     ],
+     [
+      "Paraboot Michael",
+      "485"
+     ],
+     [
+      "Crockett & Jones Boston 2",
+      "695"
+     ],
+     [
+      "Weston 180 Mohican",
+      "820"
+     ],
+     [
+      "Church's Consul 173",
+      "940"
+     ]
+    ]
+   },
+   "note": "À savoir : relevés du 30/11/2026. Boutiques lues en entier : Crockett & Jones UE, Meermin UE, Weston UE. Prix lus dans des résumés de recherche, à confirmer : Church's, Loake, Red Wing, Clarks. Le prix de la Paraboot Michael s'affichait avec le symbole ¥ depuis le Japon, le montant 485,00 est celui indiqué en euros ailleurs. Alden et Grenson : non relevés. Les prix sont TTC quand le site le précise (Church's UE), non vérifié pour les autres.",
+   "citation": "Un fait, une revendication, un avis : ne les mélange jamais.",
+   "quiz": [
+    {
+     "q": "Quelle marque appartient à Prada depuis 1999 ?",
+     "options": [
+      "Church's",
+      "Loake",
+      "Alden"
+     ],
+     "bonne": 0,
+     "ok": "Church's, fondée en 1873 à Northampton, est à Prada depuis 1999.",
+     "ko": "Non : c'est Church's. Loake est une entreprise familiale, Alden une maison familiale du Massachusetts."
+    },
+    {
+     "q": "Vrai ou faux : toutes les chaussures Meermin sont fabriquées à Majorque.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : la production est partagée entre l'Espagne et l'Asie, une partie en Chine selon le blog Stitchdown.",
+     "ko": "Non : la marque est basée à Majorque, mais une partie de la fabrication se fait en Asie."
+    },
+    {
+     "q": "À quel prix s'attendre pour un Paraboot Michael neuf (30/11/2026) ?",
+     "options": [
+      "Environ 85 €",
+      "Environ 485 €",
+      "Environ 1 485 €"
+     ],
+     "bonne": 1,
+     "ok": "485 € sur le site de la marque, d'après le relevé du 30/11/2026.",
+     "ko": "Non : 485 €, relevé le 30/11/2026. Un Church's Consul est autour de 940 €."
+    }
+   ]
+  },
+  {
+   "titre": "Japon",
+   "accroche": "Au Japon, J.M. Weston coûte 6 à 9 % de plus qu'en Europe, même une fois la taxe remboursée.",
+   "chiffre": {
+    "v": "6 à 9 %",
+    "t": "plus cher chez J.M. Weston au Japon qu'en Europe, même référence, taxe remboursée (30/11/2026)."
+   },
+   "paras": [
+    "Depuis le 1er novembre 2026, la détaxe au Japon est un remboursement. Tu paies le prix toutes taxes comprises, puis tu présentes tes achats à la douane en quittant le pays, et on te rembourse. Le délai pour sortir les biens passe de 30 à 90 jours, et ton passeport est enregistré en magasin, selon l'office du tourisme japonais. Un seuil de 5 000 ¥ par magasin et par jour circule dans la presse, mais je ne l'ai pas lu sur la page officielle.",
+    "Pour comparer, divise le prix japonais par 174,81, le cours de la BCE du 27 novembre 2026. Pour avoir le prix sans taxe, divise ensuite par 1,10 : c'est une hypothèse, celle d'une taxe de 10 % que je n'ai pas relue sur une page officielle. Une chaussure à 39 600 ¥ vaut donc environ 227 € taxe comprise, et 206 € une fois remboursée.",
+    "Chez Weston, on peut comparer la même référence, même adresse de fiche, entre la boutique japonaise et la boutique européenne. Une Chelsea boot en veau velours à semelle de gomme est à 209 000 ¥ au Japon, soit environ 1 087 € après remboursement, contre 995 € en Europe. Une Half-Hunt Derby en nubuck gras est à 187 000 ¥, environ 972 € contre 920 €. L'écart est de 9 % et de 6 % : seulement deux références comparables, donc un indice, pas une loi.",
+    "Le Japon a ses propres marques, et leurs fiches sont précises. Regal, par exemple, affiche la méthode de montage (製法, seihō) et la possibilité de réparer (修理). Une chaussure droite noire en cuir de bœuf, montage collé, largeur EE : 29 700 ¥, environ 170 €. Un autre modèle droit noir, en Goodyear avec une semelle Vibram : 39 600 ¥, environ 227 €, les deux faits au Japon.",
+    "Un détail de marché pour finir sur le Japon : Meermin raconte que son premier grand succès a été là-bas, au rayon chaussures du grand magasin Isetan, à Tokyo, d'après un blog spécialisé. Ce n'est pas une preuve de qualité, seulement le signe que les classiques européens abordables se vendent bien au Japon.",
+    "Pense au retour : en France, les douanes ont leurs propres règles de franchise pour les voyageurs. Je ne les ai pas vérifiées pour ce cours, regarde-les avant de remplir ta valise. Pense aussi aux largeurs : une fiche japonaise indique souvent EE, une largeur plus généreuse que le D, la largeur de base des hommes dans le système nord-américain. Le mieux reste d'essayer sur place."
+   ],
+   "tableau": {
+    "cols": [
+     "Au Japon, TTC",
+     "Environ en €"
+    ],
+    "rows": [
+     [
+      "Regal collé, 29 700 ¥",
+      "170 €"
+     ],
+     [
+      "Regal Goodyear, 39 600 ¥",
+      "227 €"
+     ],
+     [
+      "Weston Chelsea, 209 000 ¥",
+      "1 196 € (1 087 € net)"
+     ],
+     [
+      "Weston derby, 187 000 ¥",
+      "1 070 € (972 € net)"
+     ]
+    ]
+   },
+   "note": "À savoir : prix lus sur les boutiques officielles de Regal et de J.M. Weston Japon le 30/11/2026, taxe comprise, convertis au cours BCE du 27/11 (174,81 ¥ pour 1 €). La taxe de 10 % et le seuil de 5 000 ¥ ne sont pas relus sur une page officielle. Seules deux références Weston existent dans les deux boutiques.",
+   "citation": "Compare toujours après la taxe, au cours du jour.",
+   "quiz": [
+    {
+     "q": "Vrai ou faux : depuis le 1er novembre 2026, la détaxe au Japon est un remboursement demandé à la douane en quittant le pays.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 0,
+     "ok": "Vrai, selon l'office du tourisme japonais : remboursement à la douane au départ, délai de sortie porté à 90 jours.",
+     "ko": "Non : c'est bien un remboursement demandé à la douane, depuis le 1er novembre 2026."
+    },
+    {
+     "q": "Combien vaut environ 39 600 ¥ au cours BCE du 27/11/2026 ?",
+     "options": [
+      "Environ 227 €",
+      "Environ 22,70 €",
+      "Environ 396 €"
+     ],
+     "bonne": 0,
+     "ok": "39 600 divisés par 174,81 font environ 227 €.",
+     "ko": "Non : 39 600 ¥ divisés par 174,81 font environ 227 €."
+    },
+    {
+     "q": "Quel mot cherches-tu sur une fiche japonaise pour connaître le montage de la chaussure ?",
+     "options": [
+      "製法 (seihō)",
+      "色 (couleur)",
+      "税込 (taxe comprise)"
+     ],
+     "bonne": 0,
+     "ok": "製法 : la méthode de fabrication, donc le montage. 税込 veut dire taxe comprise.",
+     "ko": "Non : c'est 製法, la méthode de fabrication. 色 est la couleur et 税込 la taxe comprise."
+    }
+   ]
+  },
+  {
+   "titre": "Test",
+   "accroche": "Cinq gestes, deux minutes, et tu sais si la paire est faite pour durer.",
+   "chiffre": {
+    "v": "5 gestes",
+    "t": "pour juger une paire en boutique ou sur Vinted, sans rien savoir de la marque."
+   },
+   "paras": [
+    "Ces cinq gestes ne sont pas dans une étude : ce sont des conseils de pratique, appuyés sur les faits des chapitres précédents. Ils marchent en boutique, la paire en main, et sur Vinted, en demandant les bonnes photos. Fais-les dans l'ordre : le premier élimine déjà beaucoup de paires. Si le vendeur refuse de te montrer la semelle ou l'intérieur, ça dit déjà quelque chose.",
+    "Geste 1, retourne la paire. Regarde la tranche de la semelle : deux rangées de points, c'est un Goodyear ou un norvégien ; une seule ligne ou aucune, c'est du Blake ou du collé. Sur Vinted, demande la photo du dessous et celle du bord de la semelle.",
+    "Geste 2, lis l'étiquette. Pour une chaussure, elle donne la matière de la tige, de la doublure, de la première de propreté et de la semelle d'usure, selon le texte de 1996 transposé d'une directive européenne. Cherche une précision plus utile que « cuir véritable ». Sur une fiche japonaise, cherche 製法.",
+    "Geste 3, regarde l'usure : le talon est-il refait, le bout de la semelle touche-t-il déjà la trépointe ? Loake dit de ressemeler avant que l'usure atteigne la structure interne, Shoegazing quand le bout touche la trépointe. Une paire déjà refaite par un cordonnier peut ensuite être refusée par l'usine d'origine.",
+    "Geste 4, les plis et l'intérieur. Des plis au cou-de-pied sont normaux sur une paire portée, mais regarde la doublure, la première de propreté et l'odeur. Une première très usée ou déformée dit que la paire a beaucoup servi, et le prix doit le refléter. Sur Vinted, demande une photo de l'intérieur, talon compris.",
+    "Geste 5, compare au prix médian. Avant d'acheter, regarde le neuf et la médiane d'occasion du chapitre suivant : un Paraboot Michael à 200 € est dans la norme de Vinted, à 350 € il demande un état exceptionnel. Si tu prépares une chaussure pour ta marque, pose quatre questions à l'usine : quel montage, quel cuir, quelle semelle, quelles formes et largeurs."
+   ],
+   "etapes": [
+    {
+     "titre": "Retourne la paire",
+     "texte": "Une ou deux rangées de points sur la tranche de la semelle ? Goodyear ou norvégien. Aucune : Blake ou collé."
+    },
+    {
+     "titre": "Lis l'étiquette",
+     "texte": "Tige, doublure, première, semelle d'usure : cherche plus précis que « cuir véritable »."
+    },
+    {
+     "titre": "Regarde l'usure",
+     "texte": "Talon refait, bout de semelle proche de la trépointe : combien de vies restent ?"
+    },
+    {
+     "titre": "Ouvre l'intérieur",
+     "texte": "Doublure, première, odeur, plis au cou-de-pied. Sur Vinted, demande la photo."
+    },
+    {
+     "titre": "Compare au prix médian",
+     "texte": "Le neuf de la marque contre la médiane d'occasion, pas contre l'annonce voisine."
+    }
+   ],
+   "tableau": {
+    "cols": [
+     "Geste",
+     "Ce que tu cherches"
+    ],
+    "rows": [
+     [
+      "1 Retourner",
+      "Une ou deux rangées de points"
+     ],
+     [
+      "2 Étiquette",
+      "Tige, doublure, semelle"
+     ],
+     [
+      "3 Usure",
+      "Bout, talon, trépointe"
+     ],
+     [
+      "4 Intérieur",
+      "Doublure, première, plis"
+     ],
+     [
+      "5 Prix",
+      "Neuf contre médiane Vinted"
+     ]
+    ]
+   },
+   "note": "À savoir : ces gestes sont des conseils de pratique, non sourcés. Les 200 € d'un Michael viennent de la médiane des prix demandés sur Vinted le 30/11/2026, pas de prix de vente. Les quatre questions à l'usine sont un conseil, pas un cahier des charges.",
+   "citation": "Retourne la paire avant de regarder son prix.",
+   "quiz": [
+    {
+     "q": "Tu vois deux rangées de points sur la tranche de la semelle. Quel montage est le plus probable ?",
+     "options": [
+      "Goodyear ou norvégien",
+      "Collé",
+      "Blake"
+     ],
+     "bonne": 0,
+     "ok": "Goodyear ou norvégien : la semelle est cousue à une trépointe.",
+     "ko": "Non : une seule couture ou aucune indique plutôt un Blake ou un collé. Deux rangées, c'est la trépointe."
+    },
+    {
+     "q": "Vrai ou faux : sur Vinted, une annonce sans photo de la semelle est un bon signe.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : sans la semelle, tu ne vois ni le montage ni l'usure.",
+     "ko": "Non : sans photo de la semelle, tu ne peux ni reconnaître le montage ni juger l'usure."
+    },
+    {
+     "q": "Que demander en premier sur Vinted ?",
+     "options": [
+      "La photo de la semelle et de l'intérieur",
+      "La couleur des lacets",
+      "Le prix neuf"
+     ],
+     "bonne": 0,
+     "ok": "La semelle et l'intérieur : c'est là que se lisent le montage, l'usure et les soins.",
+     "ko": "Non : demande d'abord la semelle et l'intérieur. Le prix neuf, tu peux le trouver toi-même."
+    }
+   ]
+  },
+  {
+   "titre": "Prix",
+   "accroche": "Un Paraboot Michael neuf à 485 € se demande autour de 200 € sur Vinted.",
+   "chiffre": {
+    "v": "485 → 200",
+    "t": "euros, Paraboot Michael : prix du site officiel contre médiane des annonces Vinted (84 annonces), le 30/11/2026."
+   },
+   "paras": [
+    "Comment lire ces prix : le neuf vient des sites officiels des marques, ou de revendeurs quand une étoile le marque, relevé le 30/11/2026 pendant le Black Friday, donc certains peuvent baisser. L'occasion vient de Vinted.fr, page 1 du catalogue, jusqu'à 96 annonces, en gardant celles dont le titre contient le mot cherché. Ce sont des prix demandés, pas des prix de vente, avec du bruit.",
+    "Le neuf d'abord : Clarks Desert Boot 130 à 150 €, Meermin 200 à 220 € pour une paire de ville en veau et 330 à 375 € en cordovan, Red Wing Iron Ranger 379 €*, Paraboot Michael 485 €. Chez Crockett & Jones, le Boston 2 est à 695 €, la Hallam à 720 € et la Chelsea 5 à 760 €. Church's Consul : 940 €. Chez Weston, le 180 est à 480, 820 ou 2 690 € selon le montage.",
+    "L'occasion ensuite, en médiane des prix demandés : Meermin 129 €, Church's 150 €, Loake 150 €, Grenson 150 €, Carmina 160 €, Crockett & Jones 170 €, Paraboot 180 €, Red Wing Iron Ranger 225 €, Alden 260 €, Weston avec le mot « 180 » 245 €, et la Desert Boot de Clarks 40 €. Un Michael d'occasion à 200 € représente 41 % du prix neuf. Chez Crockett & Jones, 170 € contre 695 à 760 € neuf.",
+    "Fais le calcul d'une rotation de trois paires : neuves chez Meermin en veau, environ 615 à 660 € ; neuves chez Crockett & Jones, de 2 085 à 2 280 €, par exemple 2 175 € pour un Boston 2, une Hallam et une Chelsea 5 ; d'occasion, à la médiane Vinted, environ 400 à 600 €. À prévoir ensuite : un ressemelage à 210 ou 230 € chez Crockett & Jones, soit environ 30 % du prix d'un Boston 2 neuf.",
+    "Si tu revends, sache que les maisons elles-mêmes valorisent la seconde main. Weston revend des paires restaurées sous le nom Weston Vintage : un 180 à environ 330 € d'après la presse, à peu près la moitié du neuf. Sur Vinted, le mot « Goodyear » dans le titre donne une médiane de 120 € sur 18 annonces seulement, trop peu pour conclure. Dans ton annonce, précise le montage et l'état de la semelle : c'est ce que tu aurais voulu savoir en achetant.",
+    "Au Japon, les prix de Regal, de 170 à 227 €, ne se comparent pas à ceux des marques européennes, d'autres montages et d'autres cuirs. Chez Weston, la même référence coûte plus cher au Japon, même après remboursement. Et si tu prépares une chaussure pour ta marque, retiens ceci : ce que tu paies chez ces maisons, ce sont des choix de fabrication, montage, cuir, semelle, pas seulement un nom."
+   ],
+   "tableau": {
+    "cols": [
+     "Modèle",
+     "Neuf → Vinted (€)"
+    ],
+    "rows": [
+     [
+      "Paraboot Michael",
+      "485 → 200"
+     ],
+     [
+      "Crockett & Jones (mot seul)",
+      "695 à 760 → 170"
+     ],
+     [
+      "Church's (mot seul)",
+      "940 → 150"
+     ],
+     [
+      "Meermin (mot seul)",
+      "200 à 220 → 129"
+     ],
+     [
+      "Red Wing Iron Ranger",
+      "379* → 225"
+     ],
+     [
+      "Clarks Desert Boot",
+      "130 à 150 → 40"
+     ],
+     [
+      "Weston (mot « 180 »)",
+      "480 à 820 → 245"
+     ]
+    ]
+   },
+   "note": "À savoir : médianes de la page 1 de Vinted.fr (de 46 à 96 annonces), filtrées sur le mot du titre : « Church's » ou « Meermin » mélangent tous les modèles. Prix demandés, pas prix de vente. Neuf : Crockett & Jones, Meermin, Weston et Paraboot sur les sites des marques ; Church's, Red Wing et Clarks lus dans des résumés de recherche ; Alden et Grenson non relevés.",
+   "citation": "Compare toujours le prix neuf et la médiane d'occasion avant d'acheter ou de revendre.",
+   "quiz": [
+    {
+     "q": "À quel prix s'attendre en occasion pour un Paraboot Michael (médiane Vinted, 30/11/2026) ?",
+     "options": [
+      "Environ 20 €",
+      "Environ 200 €",
+      "Environ 485 €"
+     ],
+     "bonne": 1,
+     "ok": "Environ 200 €, une médiane de prix demandés sur 84 annonces.",
+     "ko": "Non : environ 200 €. À 485 €, c'est le prix du neuf."
+    },
+    {
+     "q": "Combien coûte, chez Crockett & Jones, refaire une semelle de cuir simple ?",
+     "options": [
+      "210 €",
+      "21 €",
+      "700 €"
+     ],
+     "bonne": 0,
+     "ok": "210 €, tarif de la boutique européenne relevé le 30/11/2026.",
+     "ko": "Non : 210 €. Ni 21 € ni 700 € : c'est environ 30 % d'un Boston 2 neuf."
+    },
+    {
+     "q": "Vrai ou faux : les médianes Vinted de ce chapitre sont des prix de vente réels.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : ce sont des prix demandés par les vendeurs, avec du bruit.",
+     "ko": "Non : Vinted affiche des prix demandés. Le prix final peut être plus bas."
+    }
+   ]
+  }
+ ],
+ "credits_titre": "Sources : Loake, Horween, Crockett & Jones, Paraboot, J.M. Weston (Europe et Japon), Meermin, Regal Japon, Shoegazing, The Shoe Snob, Bespoke Unit, Gentleman's Gazette, Wikipédia (Goodyear welt, Blake stitch, cordovan, cuir, Vibram, Oxford, Derby, Chelsea boot, pointures, cirage), Que Choisir, DGCCRF, JNTO (détaxe), BCE (change) et Vinted (prix demandés). Faits, contradictions, incertains et liens : <a href=\"https://github.com/damienrsl/cours-chaussures-classiques/blob/main/recherche.md\">recherche.md</a>. <a href=\"https://damienrsl.github.io/cours-vetement/\">Tous les cours vêtement</a>. Photos Wikimedia Commons, libres de droits : les crédits sont sous chaque image.",
+ "credits": []
+}
